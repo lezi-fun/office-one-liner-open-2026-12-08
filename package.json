@@ -1,0 +1,7 @@
+{
+  "name": "office-one-liner-open-entry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic one-line entry for The Office One-Liner Open"
+}
